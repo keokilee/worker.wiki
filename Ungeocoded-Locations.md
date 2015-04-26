@@ -1,4 +1,4 @@
-This is a partial list based on a scraper that has been running for about a week. It's alphabetical, so you can sort of tell where the most help would be needed.
+This is a partial list based on a scraper that has been running for about a week. It's alphabetical, so you can sort of tell where the most help would be needed. Easiest way to geocode these locations would be to use http://www.latlong.net/
 
 ```
 Address,Location
